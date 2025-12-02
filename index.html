@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rodrigo Toledo</title>
+  <meta name="description" content="Desenvolvedor Full-stack | React Native, Rails, Shopify | Criador de coisas que facilitam a vida" />
+
+  <!-- Open Graph pra ficar lindo quando compartilharem -->
+  <meta property="og:title" content="Rodrigo Toledo" />
+  <meta property="og:description" content="Dev full-stack apaixonado por React Native, Ruby on Rails e soluções simples que funcionam." />
+  <meta property="og:image" content="https://rtoledo.inf.br/og-image.jpg" />
+  <meta property="og:url" content="https://rtoledo.inf.br" />
+
+  <style>
+    :root {
+      --bg: #232428;
+      --card: #2b2d31;
+      --text: #e0e0e0;
+      --text-muted: #b0b0b0;
+      --accent: #949293;
+      --accent-hover: #3f3d3e;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 640px;
+      width: 100%;
+      background: var(--card);
+      border-radius: 16px;
+      padding: 3rem 2.5rem;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+      text-align: center;
+    }
+
+    .avatar {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 6px solid var(--accent);
+      margin-bottom: 1.5rem;
+      object-fit: cover;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      background: linear-gradient(90deg, #949293, #3f3d3e);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .role {
+      color: var(--accent);
+      font-size: 1.25rem;
+      margin-bottom: 1.5rem;
+      font-weight: 500;
+    }
+
+    p {
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+      font-size: 1.1rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+      margin-top: 2rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: #36393f;
+      color: white;
+      padding: 0.9rem 1.5rem;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      min-width: 200px;
+    }
+
+    .btn:hover {
+      background: var(--accent);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(202, 80, 148, 0.3);
+    }
+
+    .btn svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    footer {
+      margin-top: 3rem;
+      color: #666;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="https://avatars.githubusercontent.com/u/1379188?v=4" alt="Rodrigo Toledo" class="avatar" />
+    <h1>Rodrigo Toledo</h1>
+    <div class="role">Full-stack Developer & Digital Creator</div>
+
+    <p>
+      Passionate about React Native, Ruby on Rails, Shopify and solutions that really help people.<br>
+      Currently building intermittent fasting apps, online stores and internal tools that make life easier.
+    </p>
+
+    <div class="links">
+      <a href="https://github.com/rodrigotoledo" class="btn" target="_blank">
+        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6,626 0-12 5,373-12 12 0 5,302 3,438 9.8 8,207 11,387,599,111,793-.261.793-.577v-2,234c-3,338,726-4,033-1,416-4,033- 1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1,205,084 1,839 1,237 1,839 1,237 1.07 1,834 2,807 1,304 3,492,997,107-.775,418-1,305,762-1,604-2,665-.305-5,467-1,334-5,467-5,931 0-1,311,469-2,381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2047138 4609-2807 5624-5479 592143372823 1102823 2222v3293c0 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+        GitHub
+      </a>
+
+      <a href="https://wa.me/5533991221596" class="btn" target="_blank">
+        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M20.52 3.48A11.76 11.76 0 0012 0C5.373 0 0 5.373 0 12c0 2.11.553 4.083 1.516 5.82L.152 24l6.375-1.334A11.88 11.88 0 0012 24c6.627 0 12-5.373 12-12 0-3.176-1.262-6.207-3.48-8.52zM12 21.6c-1.83 0-3.548-.476-5.04-1.308l-.36-.214-3.737.78.792-3.656-.24-.382A9.59 9.59 0 012.4 12c0-5.292 4.308-9.6 9.6-9.6 5.292 0 9.6 4.308 9.6 9.6 0 5.292-4.308 9.6-9.6 9.6zm5.268-7.14c-.288-.144-1.704-.84-1.968-.936-.264-.096-.456-.144-.648.144-.192.288-.744.936-.912 1.128-.168.192-.336.216-.624.072-.288-.144-1.212-.444-2.304-1.416-1.416-1.272-1.536-1.416-.18-.408.144-.12.408-.48 1.296-.792.216-.36.108-.672-.054-.936-.156-.264-.648-1.56-.888-2 .136-.24-.552-.48-.48-.648-.48-.168-.024-.36-.024-.552-.024-.192 0-.504.072-.768.36-.264.288-1.008 1.008-1.008 2.46s1.032 2.856 1.176 3.048c.144.192 2.04 3.096 4.944 4.344.696.288 1,236,456 1,66,588,696,216 1,332.18 1,836,108,552-.072 1,704-.696 1.944-1.368.24-.672.24-1.248.168-1.368-.072-.12-.264-.192-.552-.336z"/></svg>
+        WhatsApp
+      </a>
+
+      <a href="mailto:rodrigo@rtoledo.inf.br" class="btn">
+        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        Email
+      </a>
+
+      <a href="https://linkedin.com/in/rtoledo-dev" class="btn" target="_blank">
+        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 1,75,79 1,75 1,764-.783 7-2.777 7 2.476v6.759z"/></svg>
+        LinkedIn
+      </a>
+    </div>
+
+    <footer>
+  ©   <span id="year"></span> Rodrigo Toledo • rtoledo.inf.br
+    </footer>
+
+    <script>
+      // Atualiza o ano automaticamente
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </div>
+</body>
+</html>
